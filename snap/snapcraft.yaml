@@ -42,7 +42,7 @@ parts:
     source: https://github.com/cradiy/rovar.git
     source-tag: v$SNAPCRAFT_PROJECT_VERSION
     source-depth: 1
-    rust-channel: '1.98.1'
+    rust-channel: stable
     rust-path: [crates/rovar]
     build-packages:
       - build-essential
