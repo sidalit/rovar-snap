@@ -5,10 +5,22 @@ title: Rovar
 icon: snap/gui/rovar.png
 summary: A native design editor for interfaces and interactive prototypes
 description: |
-  Rovar is a canvas design editor with artboards, vectors, text, images,
-  audio and video, reusable components, auto layout and interactive prototypes.
+  Rovar is a canvas design editor with artboards, vectors, text, images, audio
+  and video, reusable components, auto layout and interactive prototypes.
   Export PNG, SVG and Rovar documents, work locally or connect to a workspace
-  server, and let AI agents edit designs through the bundled local CLI.
+  server, and let AI agents edit designs through the rovar command.
+
+  **Requirements**
+
+  Rovar needs a working GPU.
+
+  **Getting started**
+
+  Open Rovar from your application menu.
+
+  **Access**
+
+  Rovar can open files in your home directory.
 license: MIT
 grade: stable
 confinement: strict
